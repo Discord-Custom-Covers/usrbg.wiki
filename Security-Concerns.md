@@ -8,7 +8,7 @@ Once you submit an entry, you are asked to provide your username and discriminat
 Worst case scenario: Someone with write access to this repo publishes code that makes the app temporarily unusable for anyone using a USRBG enabled theme. This will be handled as fast as possible and they will have their access perminantely restricted. These changes are also only visible. Like mentioned earlier, CSS cannot deal _real_ damage.
 
 ## Logging
-Another concern of mine is the fact that content called using a `url()` tag will send traffic to the source and back. This opens a loophole for logging possible user traffic, or even an IP possibly. To counteract this, we've banned all selfhosted links and limited image sources to discord's personal CDN and imgur.com. Any selfhosted requests will denied.
+Another concern of mine is the fact that content called using a `url()` tag will send traffic to the source and back. This opens a loophole for logging possible user traffic, or even an IP. To counteract this, we've banned all selfhosted links and limited image sources to discord's personal CDN and imgur.com. Any selfhosted requests will denied.
 
 ## Consensus
 CSS is a harmless language that can only visually impair the user experience. Little to no actual damage can be done through it, and USRBG is safe to use in your theme.

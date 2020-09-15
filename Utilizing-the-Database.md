@@ -19,7 +19,7 @@ This is a typical database entry.
 
 * The second part is the User ID. The User ID is an 18 digit string of numbers, which is assigned to each user when their account is created. This is used for identifying which user to apply the background to. The reason there are two lines associated for the User ID, is because USRBG is designed to be compatible with both BetterDiscord and Powercord. These two injectors have a different method of applying data attributes. For BetterDiscord, DevilBro's BDFDB library is required to see backgrounds. This is because BD doesn't natively add data attributes to avatars. BDFDB is included in every one of his plugins.
 
-* The third party is the entry data. Entries are stored through CSS variables. The `--user-background` variable is used to identify which background the user requested. A URL tag is required for this variable. The second variable is the popout positioning variable. Some users have backgrounds that do not fit on both a wide, and narrow aspect ratio. This means the content might not be visible on both a user popout and profile modal.
+* The third line is the entry data. Entries are stored through CSS variables. The `--user-background` variable is used to identify which background the user requested. A URL tag is required for this variable. The second variable is the popout positioning variable. Some users have backgrounds that do not fit on both a wide, and narrow aspect ratio. This means the content might not be visible on both a user popout and profile modal.
 
 # Importing the Database
 

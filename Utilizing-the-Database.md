@@ -6,8 +6,8 @@ This is a typical database entry.
 ```css
 /*User#0001*/
 
-[user_by_bdfdb="000000000000000000"]:not(img),
-[data-user-id="000000000000000000"]:not(img) {
+.root-SR8cQa [data-user-id="000000000000000000"],
+.userPopout-3XzG_A [data-user-id="000000000000000000"] {
 	--user-background: url('');
 	--user-popout-position: left/right/center !important;
 }
